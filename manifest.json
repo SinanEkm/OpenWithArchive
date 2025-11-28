@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Link Prefixer",
+    "version": "1.1",
+    "description": "Opens the current link with a specific prefix.",
+    "permissions": [
+        "activeTab",
+        "contextMenus"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_title": "Open with Prefix"
+    },
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    }
+}
